@@ -1,0 +1,12 @@
+{
+  "name": "AgroBATMAN: AI Smart Agriculture & Livestock Intelligence Platform",
+  "description": "An enterprise-grade AI agricultural and veterinary intelligence platform featuring crop & livestock disease detection, organic recommendation engines, GPS hotspot mapping, voice assistant, and predictive analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
